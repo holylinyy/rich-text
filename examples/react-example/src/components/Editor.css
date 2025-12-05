@@ -1,0 +1,95 @@
+.rich-text-editor {
+  min-height: 400px;
+  border: 1px solid #e0e0e0;
+  border-radius: 8px;
+  padding: 16px;
+  background: white;
+  font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", "Roboto", "Oxygen",
+    "Ubuntu", "Cantarell", "Fira Sans", "Droid Sans", "Helvetica Neue",
+    sans-serif;
+}
+
+.rich-text-editor:focus-within {
+  border-color: #2196f3;
+  box-shadow: 0 0 0 2px rgba(33, 150, 243, 0.1);
+}
+
+/* ProseMirror 样式 */
+.rich-text-editor :global(.ProseMirror) {
+  outline: none;
+  min-height: 360px;
+}
+
+.rich-text-editor :global(.ProseMirror p) {
+  margin: 0.5em 0;
+}
+
+.rich-text-editor :global(.ProseMirror h1) {
+  font-size: 2em;
+  font-weight: bold;
+  margin: 0.67em 0;
+}
+
+.rich-text-editor :global(.ProseMirror h2) {
+  font-size: 1.5em;
+  font-weight: bold;
+  margin: 0.75em 0;
+}
+
+.rich-text-editor :global(.ProseMirror h3) {
+  font-size: 1.17em;
+  font-weight: bold;
+  margin: 0.83em 0;
+}
+
+.rich-text-editor :global(.ProseMirror h4),
+.rich-text-editor :global(.ProseMirror h5),
+.rich-text-editor :global(.ProseMirror h6) {
+  font-weight: bold;
+  margin: 1em 0;
+}
+
+.rich-text-editor :global(.ProseMirror ul),
+.rich-text-editor :global(.ProseMirror ol) {
+  padding-left: 30px;
+  margin: 0.5em 0;
+}
+
+.rich-text-editor :global(.ProseMirror li) {
+  margin: 0.25em 0;
+}
+
+.rich-text-editor :global(.ProseMirror code) {
+  background: #f5f5f5;
+  padding: 2px 4px;
+  border-radius: 3px;
+  font-family: "Courier New", monospace;
+}
+
+.rich-text-editor :global(.ProseMirror pre) {
+  background: #f5f5f5;
+  padding: 12px;
+  border-radius: 4px;
+  overflow-x: auto;
+  margin: 0.5em 0;
+}
+
+.rich-text-editor :global(.ProseMirror pre code) {
+  background: none;
+  padding: 0;
+}
+
+.rich-text-editor :global(.ProseMirror blockquote) {
+  border-left: 4px solid #ddd;
+  padding-left: 16px;
+  margin: 0.5em 0;
+  color: #666;
+}
+
+.rich-text-editor :global(.ProseMirror strong) {
+  font-weight: bold;
+}
+
+.rich-text-editor :global(.ProseMirror em) {
+  font-style: italic;
+}
